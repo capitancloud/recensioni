@@ -194,6 +194,140 @@ html, body {
   .bio-right { align-items: center; text-align: center; }
 }
 
+/* ── Super Programmatore box ── */
+.bio-super-box {
+  position: relative;
+  background: linear-gradient(135deg, #1a0533 0%, #2d0a5e 40%, #0f1f4a 100%);
+  border: 2px solid rgba(168, 85, 247, 0.6);
+  border-radius: 16px;
+  padding: 28px 32px;
+  overflow: hidden;
+  box-shadow:
+    0 0 0 1px rgba(168,85,247,0.15),
+    0 8px 40px rgba(168,85,247,0.35),
+    0 2px 12px rgba(0,0,0,0.5);
+}
+
+.bio-super-glow {
+  position: absolute;
+  top: -40px;
+  right: -40px;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(168,85,247,0.25) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.bio-super-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.bio-super-new {
+  display: inline-block;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 14px;
+  border-radius: 999px;
+  box-shadow: 0 2px 12px rgba(168,85,247,0.5);
+}
+
+.bio-super-icon {
+  font-size: 2.2rem;
+  filter: drop-shadow(0 0 10px rgba(168,85,247,0.7));
+}
+
+.bio-super-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.3;
+  margin-bottom: 14px;
+  text-shadow: 0 0 20px rgba(168,85,247,0.4);
+}
+
+.bio-super-desc {
+  font-size: 1rem;
+  color: rgba(226,232,240,0.85);
+  line-height: 1.75;
+  margin-bottom: 12px;
+}
+
+.bio-super-desc strong {
+  color: #fff;
+  font-weight: 700;
+}
+
+.bio-super-highlight {
+  background: linear-gradient(90deg, #c084fc, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-size: 1.05em;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+}
+
+.bio-super-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.bio-super-pill {
+  background: rgba(168,85,247,0.18);
+  border: 1.5px solid rgba(168,85,247,0.45);
+  color: #d8b4fe;
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 999px;
+  letter-spacing: 0.02em;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.bio-super-pill:hover {
+  background: rgba(168,85,247,0.32);
+  border-color: rgba(168,85,247,0.7);
+}
+
+.bio-super-cta {
+  display: inline-block;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  padding: 12px 28px;
+  border-radius: 999px;
+  text-decoration: none;
+  box-shadow: 0 4px 20px rgba(168,85,247,0.45);
+  transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+.bio-super-cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(168,85,247,0.6);
+  filter: brightness(1.1);
+}
+
+@media (max-width: 700px) {
+  .bio-super-box { padding: 20px 18px; }
+  .bio-super-title { font-size: 1.1rem; }
+  .bio-super-desc { font-size: 0.93rem; }
+  .bio-super-pills { gap: 8px; }
+  .bio-super-pill { font-size: 0.78rem; padding: 5px 12px; }
+}
+
 .bio-cert-banner {
   display: flex;
   align-items: center;

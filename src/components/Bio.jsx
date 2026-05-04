@@ -50,6 +50,43 @@ export default function Bio() {
           </div>
         </div>
 
+        <div className="bio-super-box">
+          <div className="bio-super-glow" />
+          <div className="bio-super-header">
+            <span className="bio-super-new">🔥 NUOVO PERCORSO</span>
+            <span className="bio-super-icon">🤖</span>
+          </div>
+          <h3 className="bio-super-title">
+            Esperto di Programmazione &amp; AI‑Assisted Coding
+          </h3>
+          <p className="bio-super-desc">
+            Oltre al cloud, Eugenio è riconosciuto come punto di riferimento nella{' '}
+            <strong>programmazione assistita dall'Intelligenza Artificiale</strong>.
+            È il fondatore di{' '}
+            <strong className="bio-super-highlight">SUPER PROGRAMMATORE</strong> — il percorso
+            formativo che sta rivoluzionando il modo di imparare a programmare in Italia e
+            sta riscuotendo un <strong>enorme successo</strong>.
+          </p>
+          <p className="bio-super-desc">
+            Grazie a questo metodo innovativo, anche chi{' '}
+            <strong>non ha mai scritto una riga di codice</strong> riesce a creare le proprie
+            applicazioni reali, sfruttando il potere dell'AI come co‑pilota di sviluppo.
+          </p>
+          <div className="bio-super-pills">
+            <span className="bio-super-pill">💻 Programmazione con AI</span>
+            <span className="bio-super-pill">🚀 Da zero a sviluppatore</span>
+            <span className="bio-super-pill">🛠️ App reali in tempi record</span>
+          </div>
+          <a
+            href="https://superprogrammatore.it/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="bio-super-cta"
+          >
+            Scopri Super Programmatore →
+          </a>
+        </div>
+
         <div className="bio-cert-banner">
           <span className="bio-cert-icon">🏆</span>
           <div className="bio-cert-text">
